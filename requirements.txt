@@ -1,2 +1,7 @@
 fastapi[standard]
 langchain-ollama
+chromadb
+# ollama pull mistral
+langchain_community
+ollama
+# ollama pull mxbai-embed-large
